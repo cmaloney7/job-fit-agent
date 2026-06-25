@@ -5,3 +5,6 @@ __pycache__/
 .pytest_cache/
 *.egg-info/
 .DS_Store
+
+# Phase 6 -- local dev only; remove before first live run so CI can commit it
+phase6_job_search_agent/matches.db
